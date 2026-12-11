@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Read and write the SPI flash of an Innodisk EGPV-1101 (Silicon Motion SM768) through the card itself, over PCIe.
 
 No clip, no desoldering, no vendor tool. Runs as root on Linux with the card installed (developed on a Raspberry Pi 5;

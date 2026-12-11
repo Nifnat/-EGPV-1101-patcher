@@ -115,4 +115,10 @@ The patcher labels each output by its hash:
 | `egpv_verify.py` | Emulates the GOP in a built image and checks every mode |
 | `docs/NOTES.md` | Technical notes: ROM layout, GOP internals, patch details, hardware findings |
 
+## License
+
+The tools in this repository are licensed under the **GNU General Public License v3.0 only** (`GPL-3.0-only`); see [LICENSE](LICENSE).
+
+The license covers this repository's code only. It does not cover Innodisk's or Silicon Motion's firmware, nor any image you build from your own dump: those remain the vendors' property and must not be redistributed.
+
 No warranty. You are modifying the firmware of your own hardware.

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Build fixed option ROM images for the Innodisk EGPV-1101 (Silicon Motion SM768) from YOUR OWN firmware dump.
 
 No firmware is shipped with this tool. It accepts only the known Innodisk image (identified by SHA-256) and applies

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Emulate the GOP inside a built EGPV-1101 option ROM and check every video mode it offers, before you flash it.
 
 Runs the driver's own x86-64 code under unicorn with fake UEFI boot services and a fake card that records register
