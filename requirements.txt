@@ -1,0 +1,3 @@
+# egpv_flash.py needs only the Python standard library.
+uefi_firmware   # egpv_patch.py: EDK2 EfiCompress for the combo-* (GOP + full VBIOS) images
+unicorn         # egpv_verify.py: x86-64 emulation of the patched GOP (optional)

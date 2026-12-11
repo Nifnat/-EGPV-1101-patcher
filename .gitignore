@@ -1,0 +1,11 @@
+# Firmware never goes in this repository: dumps, extracted/patched images and backups are derived from Innodisk's firmware.
+*.bin
+*.rom
+*.gz
+*.zip
+out/
+backups/
+dumps/
+__pycache__/
+*.pyc
+.venv/
